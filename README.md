@@ -205,6 +205,7 @@ Generate an effective prompt for this task that:
 - [FlowGPT](https://flowgpt.com/) - Community prompt marketplace
 - [PromptBase](https://promptbase.com/) - Marketplace for prompts
 - [ShareGPT](https://sharegpt.com/) - Share ChatGPT conversations
+- [CreatorSkills](https://creatorskills.co) - Marketplace of 30+ downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth
 
 ### Development Tools
 
