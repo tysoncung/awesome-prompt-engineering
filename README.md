@@ -198,6 +198,7 @@ Generate an effective prompt for this task that:
 - [Weights & Biases Prompts](https://wandb.ai/site/prompts) - Track and version prompts
 - [Humanloop](https://humanloop.com/) - Prompt engineering IDE
 - [PromptLayer](https://promptlayer.com/) - Prompt management and tracking
+- [Future AGI](https://github.com/future-agi/future-agi) - Open-source platform to test, evaluate, and auto-optimize prompts with 70+ metrics and LLM-as-a-judge
 
 ### Prompt Libraries
 
