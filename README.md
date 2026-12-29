@@ -193,6 +193,7 @@ Generate an effective prompt for this task that:
 
 - [LangChain](https://github.com/langchain-ai/langchain) - Framework for developing LLM applications
 - [LangSmith](https://www.langchain.com/langsmith) - Testing and monitoring for LLM apps
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare recorded observations from repeated n8n missions using fixed local test inputs.
 - [PromptFoo](https://github.com/promptfoo/promptfoo) - Test and evaluate LLM outputs
 - [OpenAI Evals](https://github.com/openai/evals) - Framework for evaluating LLMs
 - [Weights & Biases Prompts](https://wandb.ai/site/prompts) - Track and version prompts
